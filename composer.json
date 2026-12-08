@@ -17,7 +17,7 @@
         "phpstan/phpstan": "*",
         "phpstan/phpstan-deprecation-rules": "*",
         "phpstan/phpstan-strict-rules": "*",
-        "rector/rector": "*",
+        "rector/rector": "^2.9.4",
         "pestphp/pest": "^5",
         "pestphp/pest-plugin-browser": "^5"
     },
